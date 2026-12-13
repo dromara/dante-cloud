@@ -5,12 +5,14 @@ herodotus:
     message-service-name: dante-cloud-message
     oss-service-name: dante-cloud-oss-ability
     iot-service-name: dante-cloud-iot-ability
+    mcp-service-name: dante-cloud-mcp-ability
     gateway-service-uri: ${herodotus.environment.gateway-server-addr}
     uaa-service-uri: ${herodotus.endpoint.gateway-service-uri}/${herodotus.endpoint.uaa-service-name}
     upms-service-uri: ${herodotus.endpoint.gateway-service-uri}/${herodotus.endpoint.upms-service-name}
     message-service-uri: ${herodotus.endpoint.gateway-service-uri}/${herodotus.endpoint.message-service-name}
     oss-service-uri: ${herodotus.endpoint.gateway-service-uri}/${herodotus.endpoint.oss-service-name}
     iot-service-uri: ${herodotus.endpoint.gateway-service-uri}/${herodotus.endpoint.iot-service-name}
+    mcp-service-uri: ${herodotus.endpoint.gateway-service-uri}/${herodotus.endpoint.mcp-service-name}
     access-token-uri: ${herodotus.endpoint.uaa-service-uri}/oauth2/token
     authorization-uri: ${herodotus.endpoint.uaa-service-uri}/oauth2/authorize
     pushed-authorization-request-uri: ${herodotus.endpoint.uaa-service-uri}/oauth2/par
