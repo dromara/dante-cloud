@@ -17,7 +17,7 @@ herodotus:
     authorization-uri: ${herodotus.endpoint.uaa-service-uri}/oauth2/authorize
     pushed-authorization-request-uri: ${herodotus.endpoint.uaa-service-uri}/oauth2/par
     token-revocation-uri: ${herodotus.endpoint.uaa-service-uri}/oauth2/revoke
-    token-introspection-uri: ${herodotus.endpoint.uaa-service-uri}/oauth2/introspect
+    token-introspection-uri: http://${herodotus.endpoint.uaa-service-name}/oauth2/introspect
     client-registration-uri: ${herodotus.endpoint.uaa-service-uri}/oauth2/register
     jwk-set-uri: ${herodotus.endpoint.uaa-service-uri}/oauth2/jwks
     oidc-client-registration-uri: ${herodotus.endpoint.uaa-service-uri}/connect/register
