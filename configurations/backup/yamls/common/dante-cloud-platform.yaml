@@ -5,17 +5,19 @@ herodotus:
     message-service-name: dante-cloud-message
     oss-service-name: dante-cloud-oss-ability
     iot-service-name: dante-cloud-iot-ability
+    mcp-service-name: dante-cloud-mcp-ability
     gateway-service-uri: ${herodotus.environment.gateway-server-addr}
     uaa-service-uri: ${herodotus.endpoint.gateway-service-uri}/${herodotus.endpoint.uaa-service-name}
     upms-service-uri: ${herodotus.endpoint.gateway-service-uri}/${herodotus.endpoint.upms-service-name}
     message-service-uri: ${herodotus.endpoint.gateway-service-uri}/${herodotus.endpoint.message-service-name}
     oss-service-uri: ${herodotus.endpoint.gateway-service-uri}/${herodotus.endpoint.oss-service-name}
     iot-service-uri: ${herodotus.endpoint.gateway-service-uri}/${herodotus.endpoint.iot-service-name}
+    mcp-service-uri: ${herodotus.endpoint.gateway-service-uri}/${herodotus.endpoint.mcp-service-name}
     access-token-uri: ${herodotus.endpoint.uaa-service-uri}/oauth2/token
     authorization-uri: ${herodotus.endpoint.uaa-service-uri}/oauth2/authorize
     pushed-authorization-request-uri: ${herodotus.endpoint.uaa-service-uri}/oauth2/par
     token-revocation-uri: ${herodotus.endpoint.uaa-service-uri}/oauth2/revoke
-    token-introspection-uri: ${herodotus.endpoint.uaa-service-uri}/oauth2/introspect
+    token-introspection-uri: http://${herodotus.endpoint.uaa-service-name}/oauth2/introspect
     client-registration-uri: ${herodotus.endpoint.uaa-service-uri}/oauth2/register
     jwk-set-uri: ${herodotus.endpoint.uaa-service-uri}/oauth2/jwks
     oidc-client-registration-uri: ${herodotus.endpoint.uaa-service-uri}/connect/register
@@ -44,7 +46,7 @@ spring:
   http:
     clients:
       imperative:
-        factory: jdk
+        factory: jetty
   web:
     error:
       include-exception: true

@@ -5,8 +5,8 @@ herodotus:
       host: 127.0.0.1
       port: 15432
       name: dante_cloud
-      username: ENC(VQOHWBUv8CXJE50zyMEhCozzElZhNbJ8suinU7Ph651G1xl4QPweElrhtXP4V0T8)
-      password: ENC(VQOHWBUv8CXJE50zyMEhCozzElZhNbJ8suinU7Ph651G1xl4QPweElrhtXP4V0T8)
+      username: ENC(4/PKjpUuCmutcTUhVvQCX2NSLCNUWhT97O+tIHIHwt4VrWltqVk9nkxhUgMTNLg3)
+      password: ENC(bU1YOyrSgNyEPCMXt2TtdSm21ZPJUFCMlmzcWW0eZhV/MfkcVS+2Z/JJ/phmwByW)
     redis:
       host: 127.0.0.1
       port: 16379

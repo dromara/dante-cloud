@@ -24,8 +24,9 @@ spring:
               ##等于1去掉一级
               filters:
                 - StripPrefix=1
-          metrics:
-            enabled: true
+          websocket:
+            allowed-origin-patterns:
+              - "http://localhost:*"
     loadbalancer:
       retry:
         enabled: true # 内部已经默认开启这里列出来说明比较重要
