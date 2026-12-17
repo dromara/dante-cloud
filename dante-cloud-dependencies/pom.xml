@@ -53,6 +53,11 @@
         <tag>HEAD</tag>
     </scm>
 
+    <issueManagement>
+        <system>Gitee</system>
+        <url>https://gitee.com/dromara/dante-cloud/issues</url>
+    </issueManagement>
+
     <url>https://www.herodotus.cn</url>
 
     <organization>
