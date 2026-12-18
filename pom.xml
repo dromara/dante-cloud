@@ -28,7 +28,7 @@
     <parent>
         <groupId>cn.herodotus.ecosystem</groupId>
         <artifactId>herodotus-ecosystem-parent</artifactId>
-        <version>4.2.0.0</version>
+        <version>4.2.1.0</version>
         <relativePath/>
     </parent>
 
